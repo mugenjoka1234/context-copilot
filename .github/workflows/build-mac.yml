@@ -15,7 +15,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npx tauri build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: context-copilot-mac
           path: src-tauri/target/release/bundle/dmg/*.dmg
